@@ -4,7 +4,8 @@ import{etatOuverture} from "./ouverture.js";
 
 initBandeau();
 
-async function afficherEtatouverture(){
+async function afficherEtatouverture()
+{
     const response = await fetch('assets/data/horaires.json');
     if(!response.ok){
         throw new Error('erreur lors du chargement des horaires');
@@ -14,15 +15,33 @@ async function afficherEtatouverture(){
     const donnees=await response.json();
 
     const zoneEtat=document.querySelector('#etat-ouverture');
-
-    if(zoneEtat){
+    const pastille = document.querySelector('#pastille');
+    
+    if(zoneEtat && pastille)
+    {
         const nvdate=new Date();
-       const resultat= etatOuverture(nvdate,donnees)
+       const resultat= etatOuverture(nvdate,donnees);
         zoneEtat.textContent=resultat;
+    
+        
+        if (resultat.includes('Ouvert') || resultat.includes('entrée passée')) 
+        {
+            pastille.classList.remove('pastille-fermee');
+            pastille.classList.add('pastille-ouverte');
+        }
+        
+        else 
+        
+        {
+            pastille.classList.remove('pastille-ouverte');
+            pastille.classList.add('pastille-fermee');
+        }
     }
+}
+    
     
 
-}
+
 
 afficherEtatouverture();
 setInterval(afficherEtatouverture,60000);
