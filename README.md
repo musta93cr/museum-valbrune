@@ -12,7 +12,7 @@ Projet de formation : intégration HTML5 / Bootstrap d'un site vitrine à partir
 
 - [x] Palier 1 : Socle 14/11/2026
 - [x] Palier 2 : 20/11/2026
-- [ ] Palier 3 : Avancé
+- [x] Palier 3 : Avancé
 
 ## Dépôt GitHub
 
@@ -29,7 +29,16 @@ CSS3: personnalisation graphique et mise en page.
 
 | semaine-2 | 20/11/2026 | Palier 2 terminé intégration des pages du Muséum de Valbrune(expositions,le muséum et mentions-légales);mise en place du responsive avec Bootstrap 5;vérification de la conformité Html et Css avec les validateurs W3C;contrôle de l'accessibilité avec WAVE;tetst d'affichage sur différentes tailles écrans;dépôt et suivi sur github.
 
-| semaine-3 (option) 
+| semaine-3 (option) 27/11/2026|Palier 3 terminé 
+installation de Bootstrap 5.3.8 et Sass avec npm;
+personnalisation des couleurs et des polices avec Sass;
+compilation vers assets/css/bootstrap-custom.css;
+remplacement du CDN Bootstrap CSS par le CSS local;
+création du .gitignore pour exclure node_modules/;
+vérification du fonctionnement CSS et JavaScript;
+déploiement vérifié sur GitHub Pages;
+Site en ligne : https://musta93cr.github.io/museum-valbrune/
+
 
 ## Lancer le projet
 Deux possibilités:1-cliquer sur Code puis "Download Zip"
@@ -279,6 +288,76 @@ solutions :
 utilisation des attributs data-bstarget,aria-controls pour relier les boutons et panneaux;
 utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis pour la répartition des colonnes.
 
+## Projet 2 – JavaScript
+
+### Travaux réalisés
+
+#### Jour 1 – Organisation du projet et préparation JavaScript
+#### Jour 1 – Organisation du projet et préparation JavaScript
+
+- prise de connaissance des consignes du Projet 2 et des fonctionnalités JavaScript à réaliser;
+- repérage de la structure existante du projet et des pages concernées;
+- organisation des fichiers JavaScript dans le dossier `assets/js/`.
+- préparation d'un fichier principal `main.js` pour centraliser le lancement des fonctionnalités JavaScript;
+- mise en place de l'utilisation des modules JavaScript avec `type="module"` dans les pages HTML;
+- préparation de la séparation du code en plusieurs fichiers selon les fonctionnalités.
+
+#### Jour 2 – Fonctionnalités JavaScript
+
+##### F1 – Bandeau d'information mémorisé
+
+- mise en place du comportement de fermeture du bandeau d'information au clic sur le bouton;
+- utilisation de `sessionStorage` pour mémoriser la fermeture du bandeau pendant la session du navigateur;
+- vérification que le bandeau reste masqué après actualisation de la page et navigation entre les pages;
+- vérification que le bandeau réapparaît lors d'une nouvelle session;
+- intégration de la fonctionnalité dans le fichier ;principal `main.js` à l'aide d'un module JavaScript;
+
+##### F2 – Indicateur d'ouverture du Muséum
+
+- Création de la fonction `etatOuverture(date, horaires)` dans `assets/js/ouverture.js` pour déterminer l'état d'ouverture à partir d'une date et des horaires fournis depuis le fichier horaires.json;
+- utilisation de l'objet JavaScript `Date` pour récupérer le jour, l'heure et les minutes;
+- gestion des différents cas : Muséum ouvert, fermé, avant l'ouverture, après la fermeture et après la dernière entrée;
+- prise en compte des jours de fermeture hebdomadaire et des fermetures annuelles;
+- calcul de l'heure de dernière entrée, fixée à 45 minutes avant la fermeture;
+- gestion de la prochaine réouverture, y compris lorsque le lendemain est un jour de fermeture;
+- intégration de l'indicateur sur la page `infos-pratiques.html`, au-dessus du tableau des horaires;
+- Chargement des horaires depuis le fichier JSON avec `fetch()` et `async/await`;
+- actualisation automatique de l'indicateur toutes les minutes avec `setInterval()`;
+- ajout de `aria-live="polite"` sur la zone d'affichage pour signaler les changements aux lecteurs d'écran;
+- réalisation et validation de neuf tests couvrant les différents états d'ouverture et de fermeture;
+
+
+### Questions posées au client et réponses obtenues:
+
+### Difficultés rencontrées et solutions trouvées:
+#### F1 – Bandeau d'information
+
+Difficultés rencontrées :
+- comprendre comment mémoriser la fermeture du bandeau pendant la session du navigateur ;
+- comprendre comment utiliser `sessionStorage` pour conserver cette information lors du changement de page ou de l'actualisation.
+
+Solutions trouvées :
+- utilisation de `sessionStorage.setItem()` pour enregistrer la fermeture du bandeau ;
+- utilisation de `sessionStorage.getItem()` au chargement de la page pour vérifier si le bandeau avait déjà été fermé.
+
+#### F2 – Indicateur d'ouverture du Muséum
+
+Difficultés rencontrées :
+- comprendre le fonctionnement de l'objet `Date`, notamment la méthode `getDay()` pour récupérer le jour de la semaine ;
+- organiser les conditions `if/else` pour gérer les différents états d'ouverture et de fermeture ;
+- comprendre comment exploiter les données du fichier JSON, notamment les tableaux et les objets contenant les horaires ;
+- calculer les heures de dernière entrée et déterminer la prochaine réouverture, en tenant compte des jours de fermeture et des fermetures annuelles ;
+- comprendre le fonctionnement de `fetch()`, `async/await` et `setInterval()` pour charger les horaires et actualiser l'affichage.
+
+Solutions trouvées :
+- approfondissement de l'objet `Date` et de la méthode `getDay()` à travers des exercices et des explications ;
+- décomposition de la fonction `etatOuverture()` en plusieurs conditions pour traiter progressivement chaque situation ;
+- utilisation de conversions en minutes pour faciliter les comparaisons entre l'heure actuelle, l'heure d'ouverture et l'heure de fermeture ;
+- réalisation de neuf tests avec différentes dates et heures pour vérifier les résultats de la fonction ;
+- utilisation de `fetch()` avec `async/await` pour récupérer les horaires du fichier JSON ;
+- utilisation de `setInterval()` pour actualiser l'indicateur toutes les minutes.
+
+
 ## Sources consultées
 Cahier des charges et wireframes fournis par Diginamic.
 
@@ -289,6 +368,8 @@ Documentation MDN sur HTML : https://developer.mozilla.org/fr/docs/Web/HTML
 Documentation officielle Git : https://git-scm.com/docs
 
 Documentation GitHub : https://docs.github.com/fr
+
+• JavaScript (MDN, en français) : https://developer.mozilla.org/fr/docs/Web/JavaScript
 
 ## Déclaration d'usage d'outils d'IA
 
