@@ -293,8 +293,14 @@ utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis p
 ### Travaux réalisés
 
 #### Jour 1 – Organisation du projet et préparation JavaScript
-#### Jour 1 – Organisation du projet et préparation JavaScript
 
+##### F1 – Bandeau d'information mémorisé
+
+- mise en place du comportement de fermeture du bandeau d'information au clic sur le bouton;
+- utilisation de `sessionStorage` pour mémoriser la fermeture du bandeau pendant la session du navigateur;
+- vérification que le bandeau reste masqué après actualisation de la page et navigation entre les pages;
+- vérification que le bandeau réapparaît lors d'une nouvelle session;
+- intégration de la fonctionnalité dans le fichier ;principal `main.js` à l'aide d'un module JavaScript;
 - prise de connaissance des consignes du Projet 2 et des fonctionnalités JavaScript à réaliser;
 - repérage de la structure existante du projet et des pages concernées;
 - organisation des fichiers JavaScript dans le dossier `assets/js/`.
@@ -305,12 +311,6 @@ utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis p
 #### Jour 2 – Fonctionnalités JavaScript
 
 ##### F1 – Bandeau d'information mémorisé
-
-- mise en place du comportement de fermeture du bandeau d'information au clic sur le bouton;
-- utilisation de `sessionStorage` pour mémoriser la fermeture du bandeau pendant la session du navigateur;
-- vérification que le bandeau reste masqué après actualisation de la page et navigation entre les pages;
-- vérification que le bandeau réapparaît lors d'une nouvelle session;
-- intégration de la fonctionnalité dans le fichier ;principal `main.js` à l'aide d'un module JavaScript;
 
 ##### F2 – Indicateur d'ouverture du Muséum
 
@@ -326,8 +326,55 @@ utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis p
 - ajout de `aria-live="polite"` sur la zone d'affichage pour signaler les changements aux lecteurs d'écran;
 - réalisation et validation de neuf tests couvrant les différents états d'ouverture et de fermeture;
 
+#### Jour 3 – Fonctionnalités JavaScript
+
+##### F3 – Validation du formulaire de contact
+
+- mise en place de la validation des champs du formulaire de contact ;
+- vérification des champs obligatoires et du format de l'adresse e-mail ;
+- utilisation de la fonction `valider()` partagée depuis `validation.js` ;
+- affichage de messages d'erreur adaptés aux champs invalides ;
+- ajout de l'attribut `aria-invalid` pour signaler les erreurs ;
+- mise en place du focus sur le premier champ invalide ;
+- affichage d'un message de confirmation lorsque le formulaire est valide.
+
+##### F4 – Compteur de caractères
+
+- mise en place d'un compteur dynamique pour le champ message ;
+- actualisation du nombre de caractères saisis à chaque événement `input` ;
+- affichage du nombre de caractères utilisés sur la limite autorisée ;
+- changement de présentation lorsque 50 caractères ou moins restent disponibles ;
+- ajout de `aria-live="polite"` pour signaler les changements aux lecteurs d'écran. 
+
+
+#### Jour 4 – Fonctionnalités JavaScript
+
+##### F5 – Validation de la lettre d'information
+
+- récupération des éléments du formulaire d'inscription à la lettre d'information ;
+- utilisation de la fonction `valider()` importée depuis `validation.js` ;
+- vérification de la validité de l'adresse e-mail lors de la soumission ;
+- affichage d'un message d'erreur lorsque l'adresse e-mail est invalide ;
+- affichage d'un message de confirmation lorsque l'inscription est valide ;
+- ajout et suppression des classes et attributs nécessaires pour signaler l'état du champ ;
+- réinitialisation du champ e-mail après une inscription valide.
+
 
 ### Questions posées au client et réponses obtenues:
+
+ Quels messages d'erreur doivent être affichés dans le formulaire de contact ?
+
+Réponse : « Les messages d'erreur du formulaire suivent la charte éditoriale du Muséum, évidemment. »
+
+Messages retenus :
+- « Ce champ est obligatoire. »
+- « Saisissez une adresse e-mail valide, par exemple nom@domaine.fr »
+- « Votre message dépasse la longueur autorisée. »
+- « Merci d'accepter l'utilisation de vos données pour envoyer le formulaire. »
+
+ Quelle est la longueur maximale autorisée pour le message du formulaire ?
+
+ « La longueur maximale du message est celle convenue avec le service informatique. »
 
 ### Difficultés rencontrées et solutions trouvées:
 #### F1 – Bandeau d'information
@@ -356,6 +403,41 @@ Solutions trouvées :
 - réalisation de neuf tests avec différentes dates et heures pour vérifier les résultats de la fonction ;
 - utilisation de `fetch()` avec `async/await` pour récupérer les horaires du fichier JSON ;
 - utilisation de `setInterval()` pour actualiser l'indicateur toutes les minutes.
+
+#### F3 et F4 : Formulaire de contact et compteur de caractères
+
+Difficultés rencontrées :
+
+- comprendre le fonctionnement de `checkValidity()` pour vérifier la validité des champs du formulaire ;
+- comprendre comment utiliser une fonction commune `valider()` et l'importer depuis un autre module JavaScript ;
+- organiser les différentes conditions de validation pour afficher le bon message d'erreur selon le champ concerné ;
+- gérer le focus sur le premier champ invalide ;
+- mettre en place la gestion de la limite de caractères du message et actualiser le compteur pendant la saisie.
+
+Solutions trouvées :
+
+- utilisation de `checkValidity()` pour vérifier les contraintes HTML des champs ;
+- création et réutilisation de la fonction `valider()` dans `validation.js` ;
+- utilisation de conditions `if/else` pour traiter les différents cas de validation ;
+- utilisation de `focus()` pour placer le curseur sur le premier champ invalide ;
+- utilisation de l'événement `input` et de la propriété `value.length` pour actualiser le compteur ;
+- ajout des attributs ARIA et des classes CSS nécessaires pour améliorer l'accessibilité et signaler les erreurs.
+
+#### F5 : Validation de la lettre d'information
+
+Difficultés rencontrées :
+
+- comprendre comment réutiliser la fonction `valider()` déjà créée pour le formulaire de contact ;
+- gérer la soumission du formulaire avec l'événement `submit` et empêcher son envoi automatique ;
+- éviter les erreurs lorsque le module JavaScript est chargé sur une page qui ne contient pas le formulaire de la lettre d'information.
+
+Solutions trouvées :
+
+- importation de la fonction `valider()` depuis `validation.js` ;
+- utilisation de `event.preventDefault()` pour contrôler la soumission du formulaire ;
+- utilisation de conditions `if/else` pour afficher le message correspondant à la validité de l'adresse e-mail ;
+- vérification de l'existence du formulaire avant d'ajouter un écouteur d'événement ;
+- utilisation des attributs ARIA et des classes CSS pour signaler les erreurs et informer l'utilisateur du résultat.
 
 
 ## Sources consultées

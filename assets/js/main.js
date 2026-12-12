@@ -2,6 +2,9 @@ import { initBandeau } from "./bandeau.js";
 
 import{etatOuverture} from "./ouverture.js";
 
+import'./formulaire.js'
+
+import'./lettre.js'
 initBandeau();
 
 async function afficherEtatouverture()

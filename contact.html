@@ -100,15 +100,18 @@
            
             <div class="row">
 
-                <div class="col-12 col-lg-7">
+                <div class="col-12 col-lg-7 ">
+                    <p id="messagesucces"></p>
 
-                    <form  class="form formContact row ">
+                    <form  class="form formContact row " novalidate>
 
                         <div class="col-12 col-lg-6 d-flex flex-column">
                             
                             <label for="nom" class="form-label">Nom*</label>
                             
-                            <input type="text"  id="nom" class="form-control" required>
+                            <input type="text"  id="nom" class="form-control" aria-describedby="erreur1" required>
+                            
+                            <p id="erreur1"></p>
                         
                         </div>
                         
@@ -126,8 +129,11 @@
                             
                             <label for="email" class="form-label">Adresse e-mail*</label>
                        
-                            <input type="text"  id="email" required class="form-control">
+                            <input type="email"  id="email"  class="form-control" aria-describedby="erreur2" required>
                        
+                            <p id="erreur2"></p>
+
+
                         </div>
                         
                        
@@ -162,10 +168,21 @@
                        
                         <div class="col-12 d-flex flex-column">
                        
-                            <label for="message" class="form-label">Message</label>
+                            <label for="message" class="form-label">Message*</label>
                        
-                            <textarea id="message" name="message" maxlength="500" required class="form-control"></textarea>
-                       
+                            <textarea id="message" name="message"  class="form-control" aria-describedby="erreur3" required></textarea>
+                            
+                            <p id="longueurmessage"></p>
+
+                            <div class="d-flex justify-content-between">
+                                
+                                <p id="erreur3"></p>
+                                
+                                <span id="compteur" aria-live="polite"></span>
+
+                            </div>
+
+
                         </div>
                        
                        
@@ -173,16 +190,18 @@
 
                             <div class="form-check">
          
-                                <input class="form-check-input" type="checkbox" id="conditionFormulaire">
+                                <input class="form-check-input" type="checkbox" id="conditionFormulaire" aria-describedby="erreur4"  required>
 
-                                <label class="form-check-label" for="conditionFormulaire">J'acepte que mes données soient utilisées pour traiter ma demande </label>
+                                <label class="form-check-label" for="conditionFormulaire">J'acepte que mes données soient utilisées pour traiter ma demande* </label>
                                 
+                                <p id="erreur4"></p>
+
                             </div>
 
 
                             <div>
                                
-                                <button class="btn">Envoyer</button>
+                                <button type="submit" class="btn" id="envoyer">Envoyer</button>
 
                                 <p class="legende">Les champs marqués d'un astérisque(*) sont obligatoires.</p>
                            

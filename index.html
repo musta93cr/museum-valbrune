@@ -281,17 +281,21 @@
               
               <div class="col-12 col-lg-4 LaLettreduMuseum ">
                 
-                <form class="formulaire d-flex flex-column gap-2">
+                <form class="formulaire d-flex flex-column gap-2" novalidate>
                     
                   <h2>La lettre du Muséum</h2>
                     
                   <p>Une fois par mois,le programme et une curiosité tiréee des réserves.</p>
                     
-                  <label for="E-mail" >Votre adresse e-mail</label> <br>
+                  <label for="email" >Votre adresse e-mail</label> <br>
                   
-                  <input type="email" id="E-mail"> <br>
+                  <input type="email" id="email" aria-describedby="messageErreur"> <br>
                   
                   <button class="btn">Je m'inscris</button>
+                  
+                  <p id="messageErreur"  aria-live="polite"></p>
+
+                  <p id="messageSucces"  aria-live="polite"></p>
                   
                   <p class="resume">Désinscription en un clic.Voir mentions légales</p>
 

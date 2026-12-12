@@ -71,6 +71,7 @@
    --mv-margin:0.5rem;
    --mv-gutter:24px;
    --mv-container-max-width:1148px;
+   --mv-border-radius:8px;
 
 }
 
@@ -330,5 +331,27 @@
 #etat-ouverture {
     margin-bottom: 0;
     line-height: 12px;
+}
+
+/*contact.js*/
+
+.champ-invalide {
+    border: 2px solid var(--mv-lichen-foncé);
+}
+
+#message {
+    min-height: 150px;
+    max-height: 150px;
+    resize: vertical; /*pour redimensionner manuellement le champ dans sa verticalité donc sans casser la mise en page responsive si c'était horizontal*/
+}
+.couleurMoins50caractères{
+  color: var(--mv-ocre);
+}
+
+.messagesuccesColor{
+  border: 5px solid var(--mv-lichen-foncé);
+  border-radius: var(--mv-border-radius);
+  padding: var(--mv-padding);
+  background-color: var(--mv-ocre);
 }
 
