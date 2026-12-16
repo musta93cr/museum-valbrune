@@ -10,9 +10,11 @@ Projet de formation : intégration HTML5 / Bootstrap d'un site vitrine à partir
 
 ## Palier atteints
 
-- [x] Palier 1 : Socle 14/11/2026
+- [x] Palier 1 :  14/11/2026
 - [x] Palier 2 : 20/11/2026
-- [x] Palier 3 : Avancé
+- [x] Palier 3 : 27/11/2026
+- [x] Palier 1(p2) : 16/12/2026
+
 
 ## Dépôt GitHub
 
@@ -39,6 +41,8 @@ vérification du fonctionnement CSS et JavaScript;
 déploiement vérifié sur GitHub Pages;
 Site en ligne : https://musta93cr.github.io/museum-valbrune/
 
+
+| p2-semaine-1 | 16/12/2026 | Palier 1 du projet 2 terminé : organisation du JavaScript en modules (F6) ; mise en place de Tailwind CSS v4 avec conservation de Bootstrap (F7 normaklement dans le palier 2) ; configuration de la compilation CSS avec npm ; intégration du fichier CSS compilé dans les pages HTML ; 
 
 ## Lancer le projet
 Deux possibilités:1-cliquer sur Code puis "Download Zip"
