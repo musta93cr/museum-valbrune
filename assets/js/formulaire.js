@@ -28,7 +28,7 @@ if (form){form.addEventListener('submit',function(event){
     const valeurmessage=message.value;
     const valeurCondition=conditionFormulaire.checked;
 
-    if(form.checkValidity() && valeurmessage.length<=500 ){
+    if(form.checkValidity() && valeurmessage.length<=800 ){
         
         erreur1.textContent = '';
         erreur2.textContent = '';

@@ -1,0 +1,21 @@
+@import 'tailwindcss' prefix(tw);
+
+@theme {
+  --color-encre: #1E2B33;
+  --color-lichen: #3d6b35;
+  --color-lichen-fonce: #30562a;
+  --color-ocre: #C9842B;
+  --color-craie: #f5F1E8;
+  --color-ardoise: #4A5763;
+  --color-blanc: #ffffff;
+
+  --font-titre: "Fraunces", Georgia, serif;
+  --font-texte: "Atkinson Hyperlegible", system-ui, sans-serif;
+
+  --breakpoint-sm: 36rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 62rem;
+  --breakpoint-xl: 75rem;
+  --breakpoint-2xl: 87.5rem;
+}
+

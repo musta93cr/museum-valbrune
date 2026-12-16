@@ -439,6 +439,76 @@ Solutions trouvées :
 - vérification de l'existence du formulaire avant d'ajouter un écouteur d'événement ;
 - utilisation des attributs ARIA et des classes CSS pour signaler les erreurs et informer l'utilisateur du résultat.
 
+## f6 – organisation du code javascript
+
+### objectif
+
+organiser le javascript du projet en modules indépendants afin de faciliter la maintenance et la réutilisation du code ;
+
+### réalisation
+
+- création d'un point d'entrée `assets/js/main.js` ;
+- chargement de `main.js` avec `type="module"` sur toutes les pages html ;
+- séparation du code en modules selon les fonctionnalités :
+  - `bandeau.js` : f1 ;
+  - `ouverture.js` : f2 ;
+  - `formulaire.js` : f3 et f4 ;
+  - `lettre.js` : f5 ;
+  - `validation.js` : fonctions de validation partagées ;
+- importation des modules et centralisation de leur initialisation dans `main.js` ;
+
+### difficultés rencontrées et solutions
+
+le fichier `main.js` étant chargé sur toutes les pages et important les différents modules javascript, certains modules recherchent des éléments html qui ne sont pas présents sur toutes les pages ;
+
+pour éviter les erreurs lors de l'exécution, nous avons ajouté des conditions `if (!...)` dans les modules. elles permettent de vérifier la présence des éléments html nécessaires avant de poursuivre l'exécution du code ;
+
+### vérifications
+
+vérification du fonctionnement des modules sur les différentes pages, notamment lorsque les éléments html recherchés sont absents ;
+
+---
+
+## f7 – mise en place de tailwind css v4 (voie b)
+
+### objectif
+
+mettre en place tailwind css v4 pour utiliser des classes utilitaires tout en conservant la compatibilité avec bootstrap ;
+
+### installation et configuration
+
+- installation de `tailwindcss` et `@tailwindcss/cli` avec npm ;
+- création du fichier source `src/css/main.css` ;
+- déclaration des couleurs, des polices et des points de rupture dans `@theme` ;
+- configuration du préfixe `tw:` afin de distinguer les classes tailwind des classes bootstrap ;
+
+### compilation
+
+- ajout des scripts npm `build:css` et `watch:css` dans `package.json` ;
+- compilation du fichier source vers `assets/css/main.css` ;
+- conservation du fichier css compilé dans le projet ;
+
+### intégration
+
+- ajout de `assets/css/main.css` dans les pages html, après les feuilles de style existantes ;
+- utilisation des classes tailwind avec le préfixe `tw:` lorsque cela est nécessaire ;
+
+exemple : `tw:!text-base` ;
+
+le modificateur `!` permet d'appliquer une règle css avec `!important`, afin de lui donner la priorité sur les autres règles ;
+
+### difficultés rencontrées et solutions
+
+la présence de bootstrap et de tailwind dans le même projet pouvait entraîner des conflits entre leurs classes css ;
+
+pour éviter ces conflits, nous avons configuré le préfixe `tw:` pour les classes tailwind. nous avons également utilisé le modificateur `!` lorsque certaines règles css devaient être prioritaires ;
+
+### vérifications
+
+- vérification de la compilation du fichier css ;
+- vérification de l'application des classes utilitaires tailwind ;
+- vérification de la prise en compte des couleurs, des polices et des points de rupture déclarés dans `@theme` ;
+
 
 ## Sources consultées
 Cahier des charges et wireframes fournis par Diginamic.
