@@ -402,6 +402,17 @@ utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis p
 - vérification de l'affichage des cinq expositions et du fonctionnement du tri ;
 - vérification de l'affichage du message d'erreur en cas d'échec du chargement.
 
+#### Jour 7 – Filtre des expositions
+
+##### F9 – Filtre des expositions
+
+- création de trois boutons de filtrage : toutes, permanentes et temporaires ;
+- affichage des expositions selon le filtre sélectionné ;
+- ajout d'un compteur indiquant le nombre d'expositions affichées ;
+- gestion de l'état des boutons avec `aria-pressed` ;
+- ajout d'un style visuel pour identifier le bouton actif ;
+- vérification de l'utilisation des filtres au clavier.
+
 
 ### Questions posées au client et réponses obtenues:
 
@@ -534,6 +545,20 @@ Solutions trouvées :
 - utilisation de `createElement()` et `appendChild()` pour construire les cartes ;
 - utilisation de `sort()` et de `new Date()` pour classer les expositions temporaires selon leur date de fin ;
 - mise en place de `try/catch`, avec vérification de `response.ok`, pour gérer les erreurs de chargement.
+
+##### F9 – Filtre des expositions
+
+Difficultés rencontrées :
+
+- gestion de l'état actif des trois boutons ;
+- synchronisation de l'état visuel et de l'attribut `aria-pressed` ;
+- conservation de la couleur du bouton actif au survol.
+
+Solutions trouvées :
+
+- ajout et retrait de la classe `btnexpo-actif` selon le bouton sélectionné ;
+- mise à jour des attributs `aria-pressed` à chaque clic ;
+- utilisation de `hover:bg-ocre` dans la classe `.btnexpo-actif`.
 
 
 ## Sources consultées

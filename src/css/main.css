@@ -17,5 +17,27 @@
   --breakpoint-lg: 62rem;
   --breakpoint-xl: 75rem;
   --breakpoint-2xl: 87.5rem;
+
+  
 }
+.btnexpo{
+    @apply 
+    tw:w-52 
+    tw:rounded-sm 
+    tw:p-4 
+    tw:text-center
+    tw:bg-lichen 
+    tw:text-blanc 
+    tw:font-semibold 
+    tw:duration-150 
+    tw:hover:bg-lichen-fonce
+    tw:focus-visible:outline-2
+    tw:focus-visible:outline-ocre
+    tw:m-[var(--mv-margin)]
+}
+
+.btnexpo-actif {
+    @apply tw:bg-ocre tw:hover:bg-ocre
+}
+
 
