@@ -314,7 +314,6 @@ utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis p
 
 #### Jour 2 – Fonctionnalités JavaScript
 
-##### F1 – Bandeau d'information mémorisé
 
 ##### F2 – Indicateur d'ouverture du Muséum
 
@@ -364,6 +363,46 @@ utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis p
 - réinitialisation du champ e-mail après une inscription valide.
 
 
+#### Jour 1 – Organisation du projet et préparation JavaScript
+
+##### F6 – Organisation du code JavaScript
+
+- Création du fichier `main.js` pour centraliser les imports des différents modules JavaScript ;
+- découpage du code en plusieurs fichiers selon les fonctionnalités ;
+- organisation des modules dans le dossier `assets/js/`;
+- ajout de `type="module"` dans les pages HTML pour permettre l'utilisation des modules JavaScript ;
+- mise en place des vérifications de présence des éléments HTML nécessaires dans chaque module ;
+- vérification du bon fonctionnement des modules sur les différentes pages du site.
+
+#### Jour 5 – Intégration de Tailwind CSS v4
+
+##### F7 – Intégration de Tailwind CSS v4
+
+- Installation de Tailwind CSS v4 et de son outil CLI ;
+- création du fichier source `src/css/main.css` ;
+- configuration du thème avec les couleurs, les polices et les points de rupture du projet ;
+- mise en place du préfixe `tw:` pour éviter les conflits avec Bootstrap etutilisation du modificateur `!` pour appliquer une priorité aux classes Tailwind CSS lorsque nécessaire et gérer les conflits de styles avec Bootstrap ;
+- ajout des commandes npm pour compiler et surveiller les modifications du CSS ;
+- génération du fichier CSS compilé dans `assets/css/main.css` ;
+- intégration du fichier CSS compilé dans les pages HTML ;
+- vérification de la compilation et de la coexistence avec Bootstrap.
+
+#### Jour 6 – Affichage dynamique des expositions
+
+##### F8 – Affichage dynamique des expositions
+
+- Récupération des données depuis `assets/data/expositions.json` avec `fetch()` et `async/await` ;
+- affichage d'un message pendant le chargement des données ;
+- séparation des expositions permanentes et temporaires avec `filter()` ;
+- création dynamique des cartes d'exposition avec `createElement()` et `appendChild()` ;
+- affichage des titres et des images à partir des données JSON ;
+- utilisation de `textContent` pour afficher les titres et ajout des textes alternatifs aux images avec `alt` ;
+- tri des expositions temporaires selon leur date de fin, de la plus proche à la plus éloignée ;
+- gestion des erreurs de chargement avec `try/catch` ;
+- vérification de l'affichage des cinq expositions et du fonctionnement du tri ;
+- vérification de l'affichage du message d'erreur en cas d'échec du chargement.
+
+
 ### Questions posées au client et réponses obtenues:
 
  Quels messages d'erreur doivent être affichés dans le formulaire de contact ?
@@ -377,23 +416,29 @@ Messages retenus :
 - « Merci d'accepter l'utilisation de vos données pour envoyer le formulaire. »
 
  Quelle est la longueur maximale autorisée pour le message du formulaire ?
-
  « La longueur maximale du message est celle convenue avec le service informatique. »
+
+ Comment afficher les expositions temporaires?
+ «par odre croissant selon leur date de fin,on affiche d'abord celui dont la date de fin d'exposition vient avant»
+ 
 
 ### Difficultés rencontrées et solutions trouvées:
 #### F1 – Bandeau d'information
 
 Difficultés rencontrées :
+
 - comprendre comment mémoriser la fermeture du bandeau pendant la session du navigateur ;
 - comprendre comment utiliser `sessionStorage` pour conserver cette information lors du changement de page ou de l'actualisation.
 
 Solutions trouvées :
+
 - utilisation de `sessionStorage.setItem()` pour enregistrer la fermeture du bandeau ;
 - utilisation de `sessionStorage.getItem()` au chargement de la page pour vérifier si le bandeau avait déjà été fermé.
 
 #### F2 – Indicateur d'ouverture du Muséum
 
 Difficultés rencontrées :
+
 - comprendre le fonctionnement de l'objet `Date`, notamment la méthode `getDay()` pour récupérer le jour de la semaine ;
 - organiser les conditions `if/else` pour gérer les différents états d'ouverture et de fermeture ;
 - comprendre comment exploiter les données du fichier JSON, notamment les tableaux et les objets contenant les horaires ;
@@ -401,6 +446,7 @@ Difficultés rencontrées :
 - comprendre le fonctionnement de `fetch()`, `async/await` et `setInterval()` pour charger les horaires et actualiser l'affichage.
 
 Solutions trouvées :
+
 - approfondissement de l'objet `Date` et de la méthode `getDay()` à travers des exercices et des explications ;
 - décomposition de la fonction `etatOuverture()` en plusieurs conditions pour traiter progressivement chaque situation ;
 - utilisation de conversions en minutes pour faciliter les comparaisons entre l'heure actuelle, l'heure d'ouverture et l'heure de fermeture ;
@@ -443,78 +489,55 @@ Solutions trouvées :
 - vérification de l'existence du formulaire avant d'ajouter un écouteur d'événement ;
 - utilisation des attributs ARIA et des classes CSS pour signaler les erreurs et informer l'utilisateur du résultat.
 
-## f6 – organisation du code javascript
+##### F6 – Organisation du code JavaScript
 
-### objectif
+Difficultés rencontrées :
 
-organiser le javascript du projet en modules indépendants afin de faciliter la maintenance et la réutilisation du code ;
+- Comprendre l'organisation des modules JavaScript et le rôle du fichier principal `main.js` ;
+- gérer les imports des modules alors que certaines pages ne contiennent pas les éléments HTML utilisés par ces modules.
 
-### réalisation
+Solutions trouvées :
 
-- création d'un point d'entrée `assets/js/main.js` ;
-- chargement de `main.js` avec `type="module"` sur toutes les pages html ;
-- séparation du code en modules selon les fonctionnalités :
-  - `bandeau.js` : f1 ;
-  - `ouverture.js` : f2 ;
-  - `formulaire.js` : f3 et f4 ;
-  - `lettre.js` : f5 ;
-  - `validation.js` : fonctions de validation partagées ;
-- importation des modules et centralisation de leur initialisation dans `main.js` ;
+- Centralisation des imports dans `main.js` ;
+- ajout de conditions pour vérifier la présence des éléments HTML nécessaires avant l'exécution du code de chaque module ;
+- tests sur différentes pages pour vérifier que les modules ne provoquent pas d'erreurs.
 
-### difficultés rencontrées et solutions
+##### F7 – Intégration de Tailwind CSS v4
 
-le fichier `main.js` étant chargé sur toutes les pages et important les différents modules javascript, certains modules recherchent des éléments html qui ne sont pas présents sur toutes les pages ;
+Difficultés rencontrées :
 
-pour éviter les erreurs lors de l'exécution, nous avons ajouté des conditions `if (!...)` dans les modules. elles permettent de vérifier la présence des éléments html nécessaires avant de poursuivre l'exécution du code ;
+- Comprendre le fonctionnement de Tailwind CSS v4 et de son outil de compilation CLI ;
+- configurer les fichiers source et de destination pour la compilation ;
+- éviter les conflits entre les classes de Tailwind CSS et celles de Bootstrap déjà présentes dans le projet.
 
-### vérifications
+Solutions trouvées :
 
-vérification du fonctionnement des modules sur les différentes pages, notamment lorsque les éléments html recherchés sont absents ;
+- Consultation de la documentation officielle de Tailwind CSS v4 ;
+- mise en place des commandes npm pour faciliter la compilation et la surveillance des modifications ;
+- utilisation du préfixe `tw:` pour distinguer les classes Tailwind CSS de celles de Bootstrap ;
+- vérification du fonctionnement de la compilation et de l'intégration dans les pages.
 
----
+##### F8 – Affichage dynamique des expositions
 
-## f7 – mise en place de tailwind css v4 (voie b)
+Difficultés rencontrées :
 
-### objectif
+- Comprendre la récupération des données JSON avec `fetch()` et `async/await` ;
+- parcourir les données récupérées pour séparer les expositions permanentes et temporaires ;
+- créer les cartes dynamiquement à partir des données JSON ;
+- comprendre le tri des expositions temporaires à partir de leurs dates de fin ;
+- gérer les erreurs lorsque le fichier JSON ne peut pas être chargé.
 
-mettre en place tailwind css v4 pour utiliser des classes utilitaires tout en conservant la compatibilité avec bootstrap ;
+Solutions trouvées :
 
-### installation et configuration
-
-- installation de `tailwindcss` et `@tailwindcss/cli` avec npm ;
-- création du fichier source `src/css/main.css` ;
-- déclaration des couleurs, des polices et des points de rupture dans `@theme` ;
-- configuration du préfixe `tw:` afin de distinguer les classes tailwind des classes bootstrap ;
-
-### compilation
-
-- ajout des scripts npm `build:css` et `watch:css` dans `package.json` ;
-- compilation du fichier source vers `assets/css/main.css` ;
-- conservation du fichier css compilé dans le projet ;
-
-### intégration
-
-- ajout de `assets/css/main.css` dans les pages html, après les feuilles de style existantes ;
-- utilisation des classes tailwind avec le préfixe `tw:` lorsque cela est nécessaire ;
-
-exemple : `tw:!text-base` ;
-
-le modificateur `!` permet d'appliquer une règle css avec `!important`, afin de lui donner la priorité sur les autres règles ;
-
-### difficultés rencontrées et solutions
-
-la présence de bootstrap et de tailwind dans le même projet pouvait entraîner des conflits entre leurs classes css ;
-
-pour éviter ces conflits, nous avons configuré le préfixe `tw:` pour les classes tailwind. nous avons également utilisé le modificateur `!` lorsque certaines règles css devaient être prioritaires ;
-
-### vérifications
-
-- vérification de la compilation du fichier css ;
-- vérification de l'application des classes utilitaires tailwind ;
-- vérification de la prise en compte des couleurs, des polices et des points de rupture déclarés dans `@theme` ;
+- Utilisation de `async/await` pour attendre la récupération des données ;
+- utilisation de `filter()` pour séparer les deux catégories d'expositions ;
+- utilisation de `createElement()` et `appendChild()` pour construire les cartes ;
+- utilisation de `sort()` et de `new Date()` pour classer les expositions temporaires selon leur date de fin ;
+- mise en place de `try/catch`, avec vérification de `response.ok`, pour gérer les erreurs de chargement.
 
 
 ## Sources consultées
+
 Cahier des charges et wireframes fournis par Diginamic.
 
 Documentation officielle Bootstrap 5.3 : https://getbootstrap.com/docs/5.3/

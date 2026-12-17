@@ -13,7 +13,7 @@
       "Table tactile accessible en fauteuil."
     ],
     "image": {
-      "fichier": "expo-geants-jurassique.webp",
+      "fichier": "assets/img/expo-geants-jurassique.webp",
       "alt": "Colonne vertébrale d'un grand reptile fossile, éclairée de côté"
     }
   },
@@ -31,7 +31,7 @@
       "Parcours sonore, casques non nécessaires."
     ],
     "image": {
-      "fichier": "expo-forets-ici.webp",
+      "fichier": "assets/img/expo-forets-ici.webp",
       "alt": "Sous-bois stylisé avec des troncs, du feuillage et des champignons"
     }
   },
@@ -49,7 +49,7 @@
       "Livret-jeu disponible à l'accueil."
     ],
     "image": {
-      "fichier": "expo-cabinet-curiosites.webp",
+      "fichier": "assets/img/expo-cabinet-curiosites.webp",
       "alt": "Étagères garnies de coquillages et de bocaux"
     }
   },
@@ -67,7 +67,7 @@
       "Livret-jeu pour les 7-12 ans."
     ],
     "image": {
-      "fichier": "expo-plumes-riviere.webp",
+      "fichier": "assets/img/expo-plumes-riviere.webp",
       "alt": "Plumes posées au bord de l'eau, reflets de la rivière"
     }
   },
@@ -86,7 +86,7 @@
       "Déconseillé aux personnes photosensibles."
     ],
     "image": {
-      "fichier": "expo-lumieres-sous-sol.webp",
+      "fichier": "assets/img/expo-lumieres-sous-sol.webp",
       "alt": "Cristaux de minéraux fluorescents brillant dans l'obscurité"
     }
   }

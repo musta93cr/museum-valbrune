@@ -4,7 +4,10 @@ import{etatOuverture} from "./ouverture.js";
 
 import'./formulaire.js'
 
-import'./lettre.js'
+import'./lettre.js';
+
+import './expositions.js';
+
 initBandeau();
 
 async function afficherEtatouverture()
