@@ -413,6 +413,19 @@ utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis p
 - ajout d'un style visuel pour identifier le bouton actif ;
 - vérification de l'utilisation des filtres au clavier.
 
+#### Jour 8 – Fiche détaillée en fenêtre modale
+
+##### F10 – Fiche détaillée en fenêtre modale
+
+- création d'une fenêtre modale native avec l'élément HTML `dialog` ;
+- ajout d'un bouton « En savoir plus » sur chaque carte d'exposition ;
+- récupération des informations de l'exposition sélectionnée depuis les données JSON ;
+- création dynamique du contenu de la fiche avec `createElement()` et `appendChild()` ;
+- utilisation de `showModal()` pour ouvrir la fenêtre et de `close()` pour la fermer ;
+- ajout d'un bouton « Fermer la fiche » ;
+- prise en charge de la fermeture avec la touche Échap ;
+- gestion du retour du focus sur le bouton ayant ouvert la fiche.
+
 
 ### Questions posées au client et réponses obtenues:
 
@@ -559,6 +572,20 @@ Solutions trouvées :
 - ajout et retrait de la classe `btnexpo-actif` selon le bouton sélectionné ;
 - mise à jour des attributs `aria-pressed` à chaque clic ;
 - utilisation de `hover:bg-ocre` dans la classe `.btnexpo-actif`.
+
+##### F10 – Fiche détaillée en fenêtre modale
+
+Difficultés rencontrées :
+
+- comprendre le fonctionnement de l'élément natif `dialog` et des méthodes `showModal()` et `close()` ;
+- afficher les informations correspondant à l'exposition sélectionnée dans une fenêtre modale commune ;
+- gérer le retour du focus sur le bouton ayant ouvert la fiche après sa fermeture.
+
+Solutions trouvées :
+
+- utilisation de `showModal()` et `close()` pour contrôler l'ouverture et la fermeture de la fenêtre ;
+- utilisation des données de l'exposition sélectionnée pour construire dynamiquement le contenu de la fiche ;
+- utilisation de `focus()` pour replacer le focus sur le bouton d'ouverture après la fermeture.
 
 
 ## Sources consultées

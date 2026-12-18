@@ -3,6 +3,8 @@
 const expoPermanente=document.querySelector('#expoPermanente');
 const expoTemporaire=document.querySelector('#expoTemporaire');
 const button=document.querySelector('#mesBoutons');
+const dialog=document.querySelector('#dialog');
+
 
 expoPermanente.textContent='Chargement des expositions...';
 expoTemporaire.textContent='Chargement des expositions...';
@@ -23,14 +25,50 @@ async function expositions() {
         const carte =document.createElement('div');
         const titre =document.createElement('h2');
         const img =document.createElement('img');
+        const buttonDialogPerm=document.createElement('button');
+
         carte.classList.add('card');
+        buttonDialogPerm.classList.add('btnexpo');
+
         titre.textContent=element.titre;
-    
         img.src=element.image.fichier;
         img.alt=element.image.alt;
+        buttonDialogPerm.textContent='En savoir plus';
+        
+        
         carte.appendChild(titre);
         carte.appendChild(img);
+        carte.appendChild(buttonDialogPerm);
         expoPermanente.appendChild(carte);
+
+        buttonDialogPerm.addEventListener('click',function(){
+            dialog.replaceChildren();
+
+            const resume1=element.resume;
+            const description1=element.description;
+            const resumeModal1=document.createElement('h3');
+             const  descriptionModal1=document.createElement('span');
+            const fermerModal1=document.createElement('button');
+
+            fermerModal1.textContent='Fermer la fiche';
+            fermerModal1.classList.add('btnexpo');
+
+            resumeModal1.textContent=resume1;
+            descriptionModal1.textContent=description1;
+
+            dialog.appendChild(resumeModal1);
+            dialog.appendChild(descriptionModal1);
+            dialog.appendChild(fermerModal1);
+
+            dialog.showModal();
+            
+            fermerModal1.addEventListener('click',function(){
+                dialog.close();
+                buttonDialogPerm.focus();
+            })
+        })
+
+
     });
 
     
@@ -44,14 +82,52 @@ async function expositions() {
         const carte2=document.createElement('div')
         const titre2=document.createElement('h2');
         const img=document.createElement('img');
+        const buttonDialogTempo=document.createElement('button');
+
         carte2.classList.add('card');
+        buttonDialogTempo.classList.add('btnexpo');
+        
         titre2.textContent=element.titre;
+        buttonDialogTempo.textContent='En savoir plus';
         img.src=element.image.fichier;
         img.alt=element.image.alt;
+        
         carte2.appendChild(titre2);
         carte2.appendChild(img);
+        carte2.appendChild(buttonDialogTempo);
         expoTemporaire.appendChild(carte2);
+        
+        buttonDialogTempo.addEventListener('click',function(){
+            dialog.replaceChildren();
+            const resumemodal2=document.createElement('span');
+            const descriptionsModal2=document.createElement('h3');
+            const fermerModal2=document.createElement('button');
+            const resume2=element.resume;
+            const descriptions2=element.description;
+            
+            resumemodal2.textContent=resume2;
+            descriptionsModal2.textContent=descriptions2;
+            fermerModal2.textContent='Fermer la fiche';
 
+            fermerModal2.classList.add('btnexpo');
+
+
+            dialog.appendChild(resumemodal2);
+            dialog.appendChild(descriptionsModal2);
+            dialog.appendChild(fermerModal2);
+
+            dialog.showModal();
+
+            fermerModal2.addEventListener('click',function(){
+                dialog.close();
+                buttonDialogTempo.focus();
+            })
+
+        
+                
+            
+
+        })
 
 
         
@@ -87,7 +163,7 @@ async function expositions() {
     button.appendChild(buttonTemporaires);
     button.appendChild(compteur);
 
-    buttonToutes.addEventListener('click',()=>{
+buttonToutes.addEventListener('click',()=>{
         expoPermanente.style.display='block';
         expoTemporaire.style.display='block';
         
@@ -104,7 +180,7 @@ async function expositions() {
 
     });
 
-    buttonPermanentes.addEventListener('click',()=>{
+buttonPermanentes.addEventListener('click',()=>{
        
         expoPermanente.style.display='block'
         expoTemporaire.style.display='none';
@@ -118,6 +194,9 @@ async function expositions() {
         buttonPermanentes.classList.add('btnexpo-actif');
         buttonTemporaires.classList.remove('btnexpo-actif');
         buttonToutes.classList.remove('btnexpo-actif');
+
+        
+
 
 
 
