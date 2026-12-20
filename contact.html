@@ -21,7 +21,7 @@
     <a href="#contenu" class="visually-hidden-focusable">Aller au contenu principal de la page </a>
 
 
-    <header>
+    <!--<header>
         
         <nav class=" navbar navbar-expand-lg">
                 
@@ -65,7 +65,52 @@
             
         </nav>
       
-      </header>
+      </header>-->
+
+      <header>
+        
+        <nav class=" tw:w-full">
+                
+            <div class="tw:relative tw:px-3 tw:flex tw:flex-wrap tw:justify-between tw:items-center">   
+                        
+                <a  href="index.html"  ><img src="assets/img/logo-museum-valbrune.svg" alt="logo-museum-valbrune-noir" ></a>
+                        
+                <button class=" tw:lg:hidden  tw:before:content-['☰'] tw:before:text-2xl" type="button" aria-controls="menu" aria-expanded="false">
+                    
+                    
+                </button>
+                       
+                <div class="tw:hidden tw:lg:flex tw:lg:flex-1  tw:justify-center tw:items-center  tw:w-full tw:lg:w-auto" id="menu">
+                        
+                    <ul class=" tw:flex-col tw:lg:flex-row tw:flex tw:gap-4 tw:justify-center tw:mr-6 " >
+                    
+                        <li ><a  href="index.html">Accueil</a></li>
+                        
+                        <li ><a  href="le-museum.html">Le Muséum</a></li>
+                        
+                        <li ><a  href="expositions.html" >Expositions</a></li>
+                        
+                        <li ><a  href="agenda.html">Agenda</a></li>
+                        
+                        <li ><a href="infos-pratiques.html">Infos pratiques</a></li>
+                        
+                        <li ><a class="active tw:underline" href="contact.html">Contact</a></li>
+                        
+                    </ul>
+                        
+                </div>
+                
+                <div class="tw:hidden tw:lg:block tw:fixed tw:right-0  tw:z-3 tw:m-4 ">
+                
+                    <a href="" class="btn" >Billetterie</a>
+                    
+                </div>
+                        
+            </div>
+               
+        </nav>
+      
+    </header>
       
       
       <main id="contenu">
@@ -102,7 +147,8 @@
             <div class="row">
 
                 <div class="col-12 col-lg-7 ">
-                    <p id="messagesucces"></p>
+                    
+                    <p id="messagesucces" role="status"></p>
 
                     <form  class="form formContact row " novalidate>
 
@@ -171,7 +217,7 @@
                        
                             <label for="message" class="form-label">Message*</label>
                        
-                            <textarea id="message" name="message"  class="form-control" aria-describedby="erreur3" required></textarea>
+                            <textarea id="message" name="message"  class="form-control" aria-describedby="erreur3 longueurmessage" required></textarea>
                             
                             <p id="longueurmessage"></p>
 
@@ -179,7 +225,7 @@
                                 
                                 <p id="erreur3"></p>
                                 
-                                <span id="compteur" aria-live="polite"></span>
+                                <span id="compteur" aria-live="polite" role="status"></span>
 
                             </div>
 

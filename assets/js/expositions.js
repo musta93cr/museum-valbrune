@@ -1,11 +1,9 @@
-
-
 const expoPermanente=document.querySelector('#expoPermanente');
 const expoTemporaire=document.querySelector('#expoTemporaire');
 const button=document.querySelector('#mesBoutons');
 const dialog=document.querySelector('#dialog');
 
-
+if(expoPermanente && expoTemporaire){
 expoPermanente.textContent='Chargement des expositions...';
 expoTemporaire.textContent='Chargement des expositions...';
 
@@ -26,6 +24,7 @@ async function expositions() {
         const titre =document.createElement('h2');
         const img =document.createElement('img');
         const buttonDialogPerm=document.createElement('button');
+        buttonDialogPerm.type='button';
 
         carte.classList.add('card');
         buttonDialogPerm.classList.add('btnexpo');
@@ -47,7 +46,7 @@ async function expositions() {
             const resume1=element.resume;
             const description1=element.description;
             const resumeModal1=document.createElement('h3');
-             const  descriptionModal1=document.createElement('span');
+            const descriptionModal1=document.createElement('span');
             const fermerModal1=document.createElement('button');
 
             fermerModal1.textContent='Fermer la fiche';
@@ -83,6 +82,7 @@ async function expositions() {
         const titre2=document.createElement('h2');
         const img=document.createElement('img');
         const buttonDialogTempo=document.createElement('button');
+        buttonDialogTempo.type='button';
 
         carte2.classList.add('card');
         buttonDialogTempo.classList.add('btnexpo');
@@ -136,10 +136,16 @@ async function expositions() {
     const buttonPermanentes=document.createElement('button');
     const buttonTemporaires=document.createElement('button');
     const compteur=document.createElement('span')
+
+    buttonToutes.type='button';
+    buttonPermanentes.type='button';
+    buttonTemporaires.type='button';
+
    
     buttonToutes.textContent='Toutes';
     buttonPermanentes.textContent='Permanentes';
     buttonTemporaires.textContent='Temporaires';
+    compteur.setAttribute('role','status');
     
    
     buttonToutes.id='btnToutes';
@@ -230,3 +236,4 @@ buttonPermanentes.addEventListener('click',()=>{
 };}
 
 expositions();
+}

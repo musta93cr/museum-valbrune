@@ -8,11 +8,24 @@ import'./lettre.js';
 
 import './expositions.js';
 
+import './menu.js';
+
 initBandeau();
 
 async function afficherEtatouverture()
 {
-    const response = await fetch('assets/data/horaires.json');
+    const zoneEtat=document.querySelector('#etat-ouverture');
+    const pastille = document.querySelector('#pastille');
+    
+    
+    
+    
+    if(!zoneEtat || !pastille)
+        {return;}
+            
+    try{
+        const response = await fetch('assets/data/horaires.json');
+
     if(!response.ok){
         throw new Error('erreur lors du chargement des horaires');
 
@@ -20,12 +33,8 @@ async function afficherEtatouverture()
 
     const donnees=await response.json();
 
-    const zoneEtat=document.querySelector('#etat-ouverture');
-    const pastille = document.querySelector('#pastille');
     
-    if(zoneEtat && pastille)
-    {
-        const nvdate=new Date();
+    const nvdate=new Date();
        const resultat= etatOuverture(nvdate,donnees);
         zoneEtat.textContent=resultat;
     
@@ -42,8 +51,12 @@ async function afficherEtatouverture()
             pastille.classList.remove('pastille-ouverte');
             pastille.classList.add('pastille-fermee');
         }
-    }
-}
+    } catch(erreur){
+
+        zoneEtat.textContent='Impossible de charger les horaires pour le moment';
+
+    }}
+
     
     
 

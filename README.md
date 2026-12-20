@@ -42,7 +42,9 @@ déploiement vérifié sur GitHub Pages;
 Site en ligne : https://musta93cr.github.io/museum-valbrune/
 
 
-| p2-semaine-1 | 16/12/2026 | Palier 1 du projet 2 terminé : organisation du JavaScript en modules (F6) ; mise en place de Tailwind CSS v4 avec conservation de Bootstrap (F7 normaklement dans le palier 2) ; configuration de la compilation CSS avec npm ; intégration du fichier CSS compilé dans les pages HTML ; 
+| p2-semaine-1 | 16/12/2026 | Palier 1 du projet 2 terminé : organisation du JavaScript en modules (F6) ; mise en place de Tailwind CSS v4 avec conservation de Bootstrap (F7 normalement dans le palier 2) ; configuration de la compilation CSS avec npm ; intégration du fichier CSS compilé dans les pages HTML ;
+
+|p2-semaine-2 | 20/12/2026 | Palier 2 : personnalisation et compilation du CSS avec Tailwind, génération dynamique des expositions depuis un fichier JSON, mise en place des filtres et des fiches détaillées, remplacement de composants Bootstrap par Tailwind CSS et HTML natif. |
 
 ## Lancer le projet
 Deux possibilités:1-cliquer sur Code puis "Download Zip"
@@ -52,245 +54,186 @@ installer l'extension Live Server(pour voir les modifications en direct s'il y e
 faire un clic droit sur index.html et cliquer sur "Open with live server"
 
 ## Travail réalisé
-Jour 1 Analyse et préparation du projet
-Prise de connaissance du cahier des charges et des wireframes pour comprendre les attentes du projet.
 
-Repérage des différentes pages à réaliser et des fonctionnalités demandées.
-
-Préparation de l'environnement de travail.
-
-Récupération du projet de référence fourni par Diginamic à l'aide de Git.
-
-Copie du kit de démarrage dans un nouveau dossier pour créer mon propre projet.
-
-Création d'un dépôt Git indépendant.
-
-Création et configuration de mon dépôt personnel sur GitHub.
-
-Premier enregistrement des fichiers avec un commit, puis envoi du projet sur GitHub.
-
-
-jour2 
-Création de la page index.html, qui servira de base pour construire les autres pages du site.
-
-Mise en place d'une indentation de 2 espaces pour organiser et faciliter la lecture du code.
-
-Ajout de Bootstrap 5.3.8 : intégration de la feuille de style dans le <head> et du fichier JavaScript juste avant la fermeture de </body>.
-
-Création d'une barre de navigation responsive avec un menu burger pour les petits écrans.
-
-Mise en place des différents liens de navigation entre les pages.
-
-Création du footer avec trois colonnes pour organiser les informations, les horaires et les liens utiles, ainsi qu'une ligne pour le copyright.
-
-Jour 3 et 4:
-création de la page "museum.html"
-
-Intégration de la structure principale de la page.
-Création des différentes sections de présentation du Muséum.
-
-Intégration des images et des éléments graphiques.
-
-Travail sur la présentation de la direction et l'organisation des contenus.
-
-Ajustements de la mise en page avec Bootstrap et Flexbox.
-
-
--Jour 5:création page "infos-pratiques.html" et "contact.html"
-
-Pour la page info-pratique,j'ai fait les réalisations suivantes:
-
-intégration de la structure principale de la page;
-
-intégration et organisation des différentes sections de contenu;
-
-mise en place des éléments Bootstrap pour la navigation et la FAQ.
-
-Pour la page de contact,j'ai réalisé un travail suivant:
-
-intégration de la structure principale de la page;
-
-création et mise en forme du formulaire de contact;
-
-intégration des coordonnées et des réseaux sociaux;
-
-
--Jour 6: application de la charte graphique et harmonisation
-
-reprise du header sur les différentes pages pour harmoniser la navigation.
-
-modification du positionnement du bouton Billetterie;
-
-travail sur les arrondis des boutons et des éléments graphiques;
-
-ajustement des états de survol et de focus;
-
-amélioration de l'espacement des éléments du formulaire;
-
-harmonisation des pictogrammes et des réseaux sociaux;
-
-ajout d'une bordure au badge présent sur la page d'accueil;
-
-ajustement de l'alignement entre les textes et les pictogrammes;
-
-
--Jour 7: page Le Muséum
-
-travail sur le contenu textuel et visuel de la page;
-
-intégration des repères chronologiques;
-
-mise en forme de la citation;
-
-ajustement de la disposition des textes et des images;
-
-travail sur les alignements et les espacements;
-
-
--Jour 8:page Expositions:
-
-Utilisation de Flexbox et des classes Bootstrap pour gérer les alignements et la répartition des éléments.
-
-Aide et ressources utilisées
-
-Documentation Bootstrap.
-
-Documentation MDN.
-
-Assistance IA pour comprendre les comportements CSS.
-
-Jour 8 – Page Expositions
-
-Travail effectué
-
-création des cartes horizontales;
-
-intégration des badges;
-
-mise en place de l'encart consacré aux groupes;
-
-travail sur la disposition des images et des textes;
-
-ajustement de la mise en page responsive;
-
-
--Jour 9:
-
-vérification du code HTML de l'ensemble des pages avec le validateur W3C;
-
-vérification de la feuille de style CSS avec le validateur CSS du W3C;
-
-contrôle de l'accessibilité avec l'outil Wave Evaluation Tool: textes alternatifs des images, liens d'évitement, structure des titres et navigation au clavier;
-
-vérification des dimensions et du poids des images utilisées sur le site;
-
-tests du responsive design sur différentes résolutions : 375 px, 768 px et 1280 px;
-
-corrections des erreurs détectées lors des vérifications;
-
--Jour 10: Page Agenda
-
-création de la page agenda.html;
-
-Mise en place de trois accordéons Bootstrap pour afficher et masquer le contenu prévu;
-
-configuration des identifiants et des attributs nécessaires au fonctionnement des accordéons;
-
-utilisation de Flexbox et des classes Bootstrap pour organiser le contenu sur plusieurs colonnes;
-
-adaptation de l'affichage responsive pour empiler le contenu sur petit écran.
-
--Jour 10(palier 3) : Personnalisation Bootstrap avec Sass
-installation de Bootstrap 5.3.8 et Sass avec npm;
-création de scss/custom.scss;
-personnalisation des couleurs et des polices Bootstrap;
-compilation vers assets/css/bootstrap-custom.css;
-remplacement du CDN Bootstrap par le CSS local;
-création du .gitignore pour exclure node_modules/;
-vérification de la mise en ligne du site sur GitHub Pages;
-ajout du lien du site déployé.
+## Jour 1 Analyse et préparation du projet
+- prise de connaissance du cahier des charges et des wireframes pour comprendre les attentes du projet ;
+- repérage des différentes pages à réaliser et des fonctionnalités demandées ;
+- préparation de l'environnement de travail ;
+- récupération du projet de référence fourni par Diginamic à l'aide de Git ;
+- copie du kit de démarrage dans un nouveau dossier pour créer mon propre projet ;
+- création d'un dépôt Git indépendant ;
+- création et configuration de mon dépôt personnel sur GitHub ;
+- premier enregistrement des fichiers avec un commit, puis envoi du projet sur GitHub.
+
+
+## Jour2 Création de la page index.html, qui servira de base pour construire les autres pages du site.
+
+- mise en place d'une indentation de 2 espaces pour organiser et faciliter la lecture du code ;
+- ajout de Bootstrap 5.3.8 : intégration de la feuille de style dans le `<head>` et du fichier JavaScript juste avant la fermeture de `</body>` ;
+- création d'une barre de navigation responsive avec un menu burger pour les petits écrans ;
+- mise en place des différents liens de navigation entre les pages ;
+- création du footer avec trois colonnes pour organiser les informations, les horaires et les liens utiles, ainsi qu'une ligne pour le copyright.
+
+## Jour 3 et 4: création de la page "museum.html"
+
+- intégration de la structure principale de la page ;
+- création des différentes sections de présentation du Muséum ;
+- intégration des images et des éléments graphiques ;
+- mise en place de la présentation de la direction et organisation des contenus ;
+- ajustements de la mise en page avec Bootstrap et Flexbox.
+
+## Jour 5:création page "infos-pratiques.html" et "contact.html"
+
+page infos pratiques :
+- intégration de la structure principale de la page ;
+- intégration et organisation des différentes sections de contenu ;
+- mise en place des composants Bootstrap pour la navigation et la FAQ.
+
+page contact :
+- intégration de la structure principale de la page ;
+- création et mise en forme du formulaire de contact ;
+- intégration des coordonnées et des réseaux sociaux.
+
+## Jour 6: application de la charte graphique et harmonisation
+
+- reprise du header sur les différentes pages pour harmoniser la navigation ;
+- modification du positionnement du bouton billetterie ;
+- travail sur les arrondis des boutons et des éléments graphiques ;
+- ajustement des états de survol et de focus ;
+- amélioration de l'espacement des éléments du formulaire ;
+- harmonisation des pictogrammes et des réseaux sociaux ;
+- ajout d'une bordure au badge présent sur la page d'accueil ;
+- ajustement de l'alignement entre les textes et les pictogrammes.
+
+## Jour 7: page Le Muséum
+
+- travail sur le contenu textuel et visuel de la page ;
+- intégration des repères chronologiques ;
+- mise en forme de la citation ;
+- ajustement de la disposition des textes et des images ;
+- travail sur les alignements et les espacements.
+
+
+## Jour 8 – Page Expositions
+
+- création des cartes horizontales ;
+- intégration des badges ;
+- mise en place de l'encart consacré aux groupes ;
+- travail sur la disposition des images et des textes ;
+- ajustement de la mise en page responsive.
+
+## Jour 9
+
+- vérification du code HTML de l'ensemble des pages avec le validateur W3C ;
+- vérification de la feuille de style CSS avec le validateur CSS du W3C ;
+- contrôle de l'accessibilité avec l'outil WAVE Evaluation Tool : textes alternatifs des images, liens d'évitement, structure des titres et navigation au clavier ;
+- vérification des dimensions et du poids des images utilisées sur le site ;
+- tests du responsive design sur différentes résolutions : 375 px, 768 px et 1280 px ;
+- correction des erreurs détectées lors des vérifications.
+
+## Jour 10: Page Agenda
+
+- création de la page `agenda.html` ;
+- mise en place de trois accordéons Bootstrap pour afficher et masquer le contenu ;
+- configuration des identifiants et des attributs nécessaires au fonctionnement des accordéons ;
+- utilisation de Flexbox et des classes Bootstrap pour organiser le contenu sur plusieurs colonnes ;
+- adaptation de l'affichage responsive pour empiler le contenu sur petit écran.
+
+## Jour 10(palier 3) 
+
+- personnalisation de Bootstrap avec Sass ;
+- installation de Bootstrap 5.3.8 et de Sass avec npm ;
+- création du fichier `scss/custom.scss` ;
+- personnalisation des couleurs et des polices Bootstrap ;
+- compilation vers `assets/css/bootstrap-custom.css` ;
+- remplacement du CDN Bootstrap par le fichier CSS local ;
+- création du fichier `.gitignore` pour exclure le dossier `node_modules/` ;
+- vérification de la mise en ligne du site sur GitHub Pages ;
+- ajout du lien vers le site déployé.
 
 ## Lien de mise en ligne (palier 3)
 https://musta93cr.github.io/museum-valbrune/
 
 ## Questions posées au client et réponses obtenues
 
-19/11/2026:quel est  le message de lancement dans la page accueil?  réponse :nocturne gratuite pour le premier jeudi de chque mois.
+19/11/2026:quel est  le message de lancement dans la page accueil?  
+réponse :nocturne gratuite pour le premier jeudi de chaque mois.
 
-19/11/2026 :pour le tarif famille,quell est la conditon et le prix  ?le tarif est de 20€ pour un groupe  deux adultes et 3 jeunes agés de 12 à 17 ans.
+19/11/2026 :pour le tarif famille,quell est la conditon et le prix  ?
+réponse:le tarif est de 20€ pour un groupe  deux adultes et 3 jeunes agés de 12 à 17 ans.
 
-19/11/2026:quelle  signature mettre après le mot de la direction? réponse:"la direction du Muséum de Valbrune" 
+19/11/2026:quelle  signature mettre après le mot de la direction? 
+réponse:"la direction du Muséum de Valbrune" 
 
 ## Difficultés rencontrées et solutions trouvées
-Jour 2:structure commune et intégration Bootstrap
 
-Organisation de la grille Bootstrap : comprendre l'imbrication des container, row et col, ainsi que la répartition des colonnes selon les points de rupture. Solution : utilisation de grilles imbriquées et adaptation des colonnes avec les classes responsive.
+## Jour 2:structure commune et intégration Bootstrap
 
-Solution : utilisation des classes responsive Bootstrap et ajustements CSS.
+## difficultés
+Organisation de la grille Bootstrap : comprendre l'imbrication des container, row et col, ainsi que la répartition des colonnes selon les points de rupture.   
 
-Jour 3-4:Page le Muséum
-difficultés:
+## solutions
+ utilisation de grilles imbriquées et adaptation des colonnes avec les classes responsive.
+
+
+## Jour 3-4:Page le Muséum
+
+## difficultés
 
 Organisation des contenus, alignement des images et des textes, gestion des espaces entre les différentes sections.
  
-solution:
+## solutions:
 
 Utilisation de grilles Bootstrap et de propriétés Flexbox pour gérer les alignements et la disposition des éléments.
 
-Jour 5: pages infos-prariques et contact
+## Jour 5: pages infos-prariques et contact
 
-difficultés:
+## difficultés
+- compréhension du fonctionnement des composants Bootstrap, notamment l'accordéon, ainsi que de la mise en forme du formulaire pour organiser ses champs sur plusieurs colonnes et adapter son affichage selon la taille de l'écran ;
+- adaptation responsive : ajustement de l'affichage des images, des tableaux et des différentes sections sur mobile et tablette.
 
--Compréhension du fonctionnement des composants Bootstrap, notamment l'accordéon, ainsi que la mise en forme du formulaire pour organiser ses champs sur plusieurs colonnes et adapter son affichage selon la taille de l'écran. 
+## solutions
 
--Adaptation responsive : ajuster l'affichage des images, des tableaux et des différentes sections sur mobile et tablette. 
+- utilisation des classes Bootstrap pour les formulaires et des attributs nécessaires au fonctionnement de l'accordéon ;
+- utilisation des classes responsive Bootstrap et ajustements CSS.
 
+## Jour6:application de la charte et harmonisation
 
-solutions:
+## difficultés
+- difficulté à positionner correctement le bouton billetterie après son intégration dans le `<ul>` de la navigation, en raison du `justify-content-between` appliqué au conteneur ;
+- difficulté à retrouver les mêmes valeurs d'arrondis que celles de la maquette.
 
-Utilisation de classes Bootstrap pour les formulaires et attributs nécessaires au fontionnement de l'accordéon;
- 
-utilisation des classes responsive Bootstrap et ajustements CSS;
+## solutions
+- déplacement du bouton billetterie dans un conteneur indépendant de celui contenant le logo et la navigation ;
+- consultation de la documentation Bootstrap pour retrouver les classes d'arrondis adaptées.
 
+## Jour7: page Le Muséum
 
--Jour6:application de la charte et harmonisation
+## difficultés
+Gestion de l'alignement des éléments et adaptation de leur disposition selon les dimensions disponibles.
 
-difficultés:
+## solutions
+utilisation de Flexbox et des classes Bootstrap pour gérer les alignements et la répartition des éléments.
 
-positionnement du bouton Billeterie parce qu'avec l'insération de celui-ci dans le Ul de la nav en-tête de page ,il ne se positionnait pas au bon endroit a cause du justify-content-between du nav.
+## Jour 8 : page Expositions
 
-solution:déplacement du bouton  Billetterie dans un conteneur indépendant de celui contenant le logo et la navigation.
-
-difficulté à retrouver les mêmes valeurs d'arrondis  que celles de la maquette.
-
-solution:consultation de la documentation Bootstrap pour retrouver les classes d'arrondis adaptées.
-
--Jour7: page Le Muséum
-
-difficultés:Gestion de l'alignement des éléments et adaptation de leur disposition selon les dimensions disponibles.
-
-solution:utilisation de Flexbox et des classes Bootstrap pour gérer les alignements et la répartition des éléments.
-
--Jour 8 : page Expositions
-
-difficultés:
-
+## difficultés
 trouver les bonnes proportions des images et organiser les éléments dans les cartes.
 
-solution:
-
+## solutions
 utilisation des classes de grille et des outils Flexbox et de Bootstrap pour organiser les contenus et adapter leur affichage.
 
--Jour 10 : page Agenda
+## Jour 10 : page Agenda
 
-difficultés : 
+## difficultés
+- compréhension du fonctionnement de l'accordéon, notamment l'organisation du contenu en colonnes pour adapter son affichage en responsive ;
+- compréhension de la répartition des éléments dans une `div` avec `d-flex` ;
+- compréhension de la relation entre les identifiants, les boutons et les panneaux de l'accordéon.
 
-compréhension du fonctionnement de l'accordéon notamment l'organisation du contenu en colonnes pour adapter son affichage en responsive,la répartition des éléments dans une div en d-flex;la relation entre les identifiants, les boutons et panneaux;
+## solutions
 
-solutions :
-
-utilisation des attributs data-bstarget,aria-controls pour relier les boutons et panneaux;
-utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis pour la répartition des colonnes.
+- utilisation des attributs `data-bs-target` et `aria-controls` pour relier les boutons aux panneaux ;
+- utilisation de Flexbox et des propriétés `flex-grow`, `flex-shrink` et `flex-basis` pour répartir les colonnes.
 
 ## Projet 2 – JavaScript
 
@@ -426,6 +369,21 @@ utilisation de flexbox et des propriétés flex-grow,flex-shrink et flex-basis p
 - prise en charge de la fermeture avec la touche Échap ;
 - gestion du retour du focus sur le bouton ayant ouvert la fiche.
 
+#### jour 9 – remplacement des composants Bootstrap
+
+##### F11 – remplacement du menu mobile et de l'accordéon de l'agenda
+
+- remplacement du menu mobile Bootstrap par un menu réalisé avec Tailwind CSS ;
+- mise en place de l'ouverture et de la fermeture du menu au clic sur le bouton hamburger ;
+- mise à jour de l'attribut `aria-expanded` selon l'état du menu ;
+- ajout de la fermeture du menu avec la touche Échap ;
+- déplacement du code JavaScript du menu dans un fichier séparé `menu.js`, importé dans `main.js` ;
+- remplacement des trois accordéons Bootstrap de la page `agenda.html` par les éléments HTML natifs `<details>` et `<summary>` ;
+- ouverture du premier mois par défaut grâce à l'attribut `open` ;
+- mise en forme des accordéons avec Tailwind CSS ;
+- adaptation de l'affichage des événements aux différentes tailles d'écran ;
+- conservation de Bootstrap pour les autres composants du site.
+
 
 ### Questions posées au client et réponses obtenues:
 
@@ -499,13 +457,13 @@ Solutions trouvées :
 
 #### F5 : Validation de la lettre d'information
 
-Difficultés rencontrées :
+## difficultés
 
 - comprendre comment réutiliser la fonction `valider()` déjà créée pour le formulaire de contact ;
 - gérer la soumission du formulaire avec l'événement `submit` et empêcher son envoi automatique ;
 - éviter les erreurs lorsque le module JavaScript est chargé sur une page qui ne contient pas le formulaire de la lettre d'information.
 
-Solutions trouvées :
+## solutions
 
 - importation de la fonction `valider()` depuis `validation.js` ;
 - utilisation de `event.preventDefault()` pour contrôler la soumission du formulaire ;
@@ -515,12 +473,12 @@ Solutions trouvées :
 
 ##### F6 – Organisation du code JavaScript
 
-Difficultés rencontrées :
+## difficultés
 
 - Comprendre l'organisation des modules JavaScript et le rôle du fichier principal `main.js` ;
 - gérer les imports des modules alors que certaines pages ne contiennent pas les éléments HTML utilisés par ces modules.
 
-Solutions trouvées :
+## solutions
 
 - Centralisation des imports dans `main.js` ;
 - ajout de conditions pour vérifier la présence des éléments HTML nécessaires avant l'exécution du code de chaque module ;
@@ -528,13 +486,13 @@ Solutions trouvées :
 
 ##### F7 – Intégration de Tailwind CSS v4
 
-Difficultés rencontrées :
+## difficultés 
 
 - Comprendre le fonctionnement de Tailwind CSS v4 et de son outil de compilation CLI ;
 - configurer les fichiers source et de destination pour la compilation ;
 - éviter les conflits entre les classes de Tailwind CSS et celles de Bootstrap déjà présentes dans le projet.
 
-Solutions trouvées :
+## solutions
 
 - Consultation de la documentation officielle de Tailwind CSS v4 ;
 - mise en place des commandes npm pour faciliter la compilation et la surveillance des modifications ;
@@ -543,7 +501,7 @@ Solutions trouvées :
 
 ##### F8 – Affichage dynamique des expositions
 
-Difficultés rencontrées :
+## difficultés
 
 - Comprendre la récupération des données JSON avec `fetch()` et `async/await` ;
 - parcourir les données récupérées pour séparer les expositions permanentes et temporaires ;
@@ -551,7 +509,7 @@ Difficultés rencontrées :
 - comprendre le tri des expositions temporaires à partir de leurs dates de fin ;
 - gérer les erreurs lorsque le fichier JSON ne peut pas être chargé.
 
-Solutions trouvées :
+## solutions
 
 - Utilisation de `async/await` pour attendre la récupération des données ;
 - utilisation de `filter()` pour séparer les deux catégories d'expositions ;
@@ -561,13 +519,13 @@ Solutions trouvées :
 
 ##### F9 – Filtre des expositions
 
-Difficultés rencontrées :
+## difficultés
 
 - gestion de l'état actif des trois boutons ;
 - synchronisation de l'état visuel et de l'attribut `aria-pressed` ;
 - conservation de la couleur du bouton actif au survol.
 
-Solutions trouvées :
+## solutions
 
 - ajout et retrait de la classe `btnexpo-actif` selon le bouton sélectionné ;
 - mise à jour des attributs `aria-pressed` à chaque clic ;
@@ -575,17 +533,49 @@ Solutions trouvées :
 
 ##### F10 – Fiche détaillée en fenêtre modale
 
-Difficultés rencontrées :
+## difficultés
 
 - comprendre le fonctionnement de l'élément natif `dialog` et des méthodes `showModal()` et `close()` ;
 - afficher les informations correspondant à l'exposition sélectionnée dans une fenêtre modale commune ;
 - gérer le retour du focus sur le bouton ayant ouvert la fiche après sa fermeture.
 
-Solutions trouvées :
+## solutions
 
 - utilisation de `showModal()` et `close()` pour contrôler l'ouverture et la fermeture de la fenêtre ;
 - utilisation des données de l'exposition sélectionnée pour construire dynamiquement le contenu de la fiche ;
 - utilisation de `focus()` pour replacer le focus sur le bouton d'ouverture après la fermeture.
+
+## difficultés
+- reproduire le fonctionnement du menu mobile sans utiliser le composant Bootstrap ;
+- comprendre comment afficher et masquer le menu avec JavaScript ;
+- maintenir à jour l'attribut `aria-expanded` lors de l'ouverture et de la fermeture du menu ;
+- gérer la fermeture du menu avec la touche Échap ;
+- remplacer le fonctionnement des accordéons Bootstrap par des éléments HTML natifs ;
+- adapter la disposition des événements et gérer les espacements sur les différentes tailles d'écran.
+
+## solutions
+- utilisation de `addEventListener()` pour écouter les clics et les événements clavier ;
+- utilisation de `classList.toggle()` pour afficher ou masquer le menu ;
+- utilisation de `setAttribute()` et `classList.contains()` pour mettre à jour l'état de  l'attribut `aria-expanded` ;
+- utilisation de `<details>` et `<summary>` pour gérer les accordéons sans JavaScript ;
+- utilisation des classes Tailwind CSS et de Flexbox pour adapter la mise en page et les espacements.
+
+## F11 remplacement du menu mobile et des accordéons par Bootstrap par Tailwindcss et Html natif
+
+- compréhension du fonctionnement de `classList.toggle()` pour afficher et masquer le menu mobile ;
+- synchronisation de l'attribut `aria-expanded` avec l'état d'ouverture et de fermeture du menu ;
+- mise en place de la fermeture du menu avec la touche Échap ;
+- compréhension du fonctionnement des éléments HTML `<details>` et `<summary>` pour remplacer les accordéons Bootstrap ;
+- adaptation de la disposition des événements avec Flexbox et Tailwind CSS ;
+- gestion des espacements et de l'alignement des éléments selon la taille de l'écran.
+
+## solutions
+- utilisation de `classList.toggle()` pour afficher ou masquer le menu au clic ;
+- utilisation de `setAttribute()` et `classList.contains()` pour mettre à jour l'état du menu dans `aria-expanded` ;
+- utilisation de `addEventListener()` pour détecter l'appui sur la touche Échap et fermer le menu ;
+- utilisation des éléments natifs `<details>` et `<summary>` pour gérer l'ouverture et la fermeture des mois sans JavaScript ;
+- utilisation des classes Tailwind CSS et de Flexbox pour organiser les événements ;
+- ajustement des espacements et des alignements pour améliorer l'affichage responsive.
 
 
 ## Sources consultées

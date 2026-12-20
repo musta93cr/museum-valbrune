@@ -21,7 +21,7 @@
     
     <a href="#contenu" class="visually-hidden-focusable">Aller au contenu principal de la page </a>
 
-    <header>
+    <!--<header>
         
         <nav class=" navbar navbar-expand-lg">
                 
@@ -65,7 +65,52 @@
             
         </nav>
       
-      </header>
+      </header> -->
+
+      <header>
+        
+        <nav class=" tw:w-full">
+                
+            <div class="tw:relative tw:px-3 tw:flex tw:flex-wrap tw:justify-between tw:items-center">   
+                        
+                <a  href="index.html"  ><img src="assets/img/logo-museum-valbrune.svg" alt="logo-museum-valbrune-noir" ></a>
+                        
+                <button class=" tw:lg:hidden  tw:before:content-['☰'] tw:before:text-2xl" type="button" aria-controls="menu" aria-expanded="false">
+                    
+                    
+                </button>
+                       
+                <div class="tw:hidden tw:lg:flex tw:lg:flex-1  tw:justify-center tw:items-center  tw:w-full tw:lg:w-auto" id="menu">
+                        
+                    <ul class=" tw:flex-col tw:lg:flex-row tw:flex tw:gap-4 tw:justify-center tw:mr-6" >
+                    
+                        <li ><a class=" active tw:underline " href="index.html">Accueil</a></li>
+                        
+                        <li ><a  href="le-museum.html">Le Muséum</a></li>
+                        
+                        <li ><a    href="expositions.html" >Expositions</a></li>
+                        
+                        <li ><a  href="agenda.html">Agenda</a></li>
+                        
+                        <li ><a href="infos-pratiques.html">Infos pratiques</a></li>
+                        
+                        <li ><a href="contact.html">Contact</a></li>
+                        
+                    </ul>
+                        
+                </div>
+                
+                <div class="tw:hidden tw:lg:block tw:fixed tw:right-0  tw:z-3 tw:m-4 ">
+                
+                    <a href="" class="btn" >Billetterie</a>
+                    
+                </div>
+                        
+            </div>
+               
+        </nav>
+      
+    </header>
       
       
       <main id="contenu">
@@ -95,25 +140,30 @@
         </section>
 
         <section>
+            
             <div class="container">
+               
                 <div class="row">
+                    
                     <div class="col-12 col-lg-8">
                         
-                        <div class="accordion" id="agendaAccordion">
+                        <div  id="agendaAccordion">
                             
-                            <div class="accordion-item">
+                            <details open class="tw:p-2 tw:m-2 tw:group tw:border-2  tw:rounded-2xl">
                                 
-                                <h2 class="accordion-header">
-
-                                    <button class="accordion-button" data-bs-target="#accordionNovembre" data-bs-toggle="collapse" aria-controls="accordionNovembre" aria-expanded="true" >Novembre 2026</button>
-                                    
-                                </h2>
+                                <summary class="tw:cursor-pointer tw:font-bold tw:after:content-['+'] tw:after:float-right tw:after:ml-2 tw:group-open:after:content-['-']">
+                                 
+                                    Novembre 2026
                                 
-                                <div class="accordion-collapse collapse show" id="accordionNovembre"  data-bs-parent="#agendaAccordion">
-                                    
-                                    <div class="accordion-body d-flex flex-column ">
+                                </summary>
 
-                                        <div class="d-flex  flex-column flex-lg-row">
+                                
+                                <div>
+
+
+                                    <div class=" d-flex flex-column ">
+
+                                        <div class="d-flex  flex-column flex-lg-row tw:border tw:rounded-2xl tw:p-2 tw:m-2">
 
                                             <div class="agenda-colonne" >
                                                 
@@ -127,9 +177,9 @@
                                             
                                             </div>
                                             
-                                            <div class="d-flex justify-content-between align-items-center agenda-colonne ">
+                                            <div class="d-flex tw:justify-between tw:align-start tw:items-center agenda-colonne ">
                                                 
-                                                <span class="badge" >Tout public</span>
+                                                <span class="badge " >Tout public</span>
                                              
                                                 <span>Inclus dans le billet</span>
                                             
@@ -140,7 +190,8 @@
                                         
                                         </div>
                                        
-                                        <div class="d-flex  flex-column flex-lg-row justify-content-between  ">
+                                        <div class="d-flex  flex-column flex-lg-row tw:items-start tw:border tw:rounded-2xl tw:p-2 tw:m-2">
+
 
                                             <div class="agenda-colonne" >
                                                 
@@ -154,9 +205,9 @@
                                             
                                             </div>
                                            
-                                            <div class="d-flex justify-content-between align-items-center agenda-colonne">
+                                            <div class="d-flex justify-content-between tw:items-start agenda-colonne">
                                                 
-                                                <span class="badge justify-content-start">Enfants</span>
+                                                <span class="badge ">Enfants</span>
                                                 
                                                 <span>5€</span>
                                             
@@ -165,7 +216,8 @@
                                             
                                         </div>
                                         
-                                        <div class="d-flex  flex-column flex-lg-row justify-content-between ">
+                                        <div class="d-flex  flex-column flex-lg-row tw:items-start tw:border tw:rounded-2xl tw:p-2 tw:m-2">
+
 
                                             <div class="agenda-colonne">
                                                 
@@ -196,25 +248,18 @@
                                     
                                 </div>
                             
-                            </div>
+                            </details>
                             
-                            
-                            
-                            
-                            
-                            <div class="accordion-item">
+            
+                            <details class="tw:p-2 tw:m-2 tw:border-b tw:border-2 tw:group tw:rounded-2xl">
                                 
-                                <h2 class="accordion-header">
-                                    
-                                    <button class="accordion-button collapsed" data-bs-target="#accordionDecembre" data-bs-toggle="collapse" aria-controls="accordionDecembre" aria-expanded="false" >Décembre 2026</button>
-                                    
-                                </h2>
+                                <summary class="tw:cursor-pointer tw:font-bold tw:text-lg tw:text-black tw:hover:bg-lichen tw:rounded-2xl tw:after:content-['+'] tw:after:float-right tw:after:ml-2 tw:group-open:after:content-['-']">Décembre 2026</summary>
                                 
-                                <div class="accordion-collapse collapse " id="accordionDecembre" data-bs-parent="#agendaAccordion" >
+                                <div>
                                     
-                                    <div class="accordion-body d-flex flex-column ">
+                                    <div class=" d-flex flex-column ">
                                         
-                                        <div class="d-flex  flex-column flex-lg-row justify-content-between gap-2">
+                                        <div class="d-flex  flex-column flex-lg-row justify-content-between tw:gap-2 tw:border  tw:rounded-2xl tw:p-2">
                                             
                                             <div class="agenda-colonne" >
                                                 
@@ -239,7 +284,7 @@
                                         </div>
                     
                                        
-                                        <div class="d-flex  flex-column flex-lg-row justify-content-between  ">
+                                        <div class="d-flex  flex-column flex-lg-row justify-content-between tw:gap-2 tw:border tw:rounded-2xl tw:p-2 tw:m-2" >
 
                                             <div class="agenda-colonne" >
                                                 
@@ -263,7 +308,7 @@
                                            
                                         </div>
                                         
-                                        <div class="d-flex  flex-column flex-lg-row justify-content-between gap-2">
+                                        <div class="d-flex  flex-column flex-lg-row justify-content-between tw:gap-2 tw:border tw:rounded-2xl tw:p-2">
 
                                             <div class="agenda-colonne" >
                                                 
@@ -291,36 +336,36 @@
                                    
                                 </div>
                                 
-                            </div>
+                            </details>
                             
                             
-                            <div class="accordion-item ">
+                            <details class="tw:p-2 tw:m-2 tw:border-b tw:border-2 tw:group tw:rounded-2xl">
                                 
-                                <h2 class="accordion-header">
-                                    
-                                    <button class="accordion-button collapsed" data-bs-target="#accordionJanvier" data-bs-toggle="collapse" aria-controls="accordionJanvier" aria-expanded="false" >Janvier 2027</button>
-                                    
-                                </h2>
+                                <summary class="tw:cursor-pointer tw:font-bold tw:text-lg tw:text-black tw:hover:bg-lichen tw:after:content-['+'] tw:after:float-right tw:after:ml-2 tw:group-open:after:content-['-']">
+
+                                    Janvier 2027
+
+                                </summary>
                                 
-                                <div class="accordion-collapse collapse " id="accordionJanvier" data-bs-parent="#agendaAccordion">
+                                <div>
                                     
-                                    <div class="accordion-body d-flex flex-column ">
+                                    <div class="d-flex flex-column tw:gap-3">
                                         
-                                        <div class="d-flex  flex-column flex-lg-row justify-content-between ">
+                                        <div class="d-flex  flex-column flex-lg-row tw:justify-between tw:items-center tw:gap-2 tw:border tw:rounded-xl tw:p-2 ">
                                             
-                                            <div class="agenda-colonne" >
+                                            <div class="agenda-colonne tw:p-2 tw:min-w-0" >
                                                 
                                                 <span>Jeu. 7 Janv. 18h</span>
                                            
                                             </div>
                                            
-                                            <div class="agenda-colonne">
+                                            <div class="agenda-colonne tw:p-2 tw:min-w-0">
                                                 
                                                 <span>Nocturne "Les réserves à la lampe"</span>
                                            
                                             </div>
                                            
-                                            <div class="d-flex justify-content-between align-items-center agenda-colonne">
+                                            <div class="d-flex justify-content-between tw:items-center agenda-colonne tw:p-2 tw:flex-wrap ">
                                                 
                                                 <span class="badge" >Adultes</span>
                                            
@@ -334,21 +379,22 @@
                                            
                                         </div>
                                         
-                                        <div class="d-flex  flex-column flex-lg-row justify-content-between">
+                                        <div class="d-flex  flex-column flex-lg-row tw:justify-between tw:items-center tw:gap-2 tw:border tw:rounded-xl ">
                                             
-                                            <div class="agenda-colonne" >
+                                            
+                                            <div class="agenda-colonne tw:p-2" >
                                                 
                                                 <span>Mer. 20 Janv. 14h 30</span>
                                                 
                                             </div>
                                            
-                                            <div class="agenda-colonne">
+                                            <div class="agenda-colonne tw:p-2">
                                                 
                                                 <span>Atelier "Dessiner les oiseaux"</span>
                                             
                                             </div>
                                             
-                                            <div class="d-flex justify-content-between align-items-cente agenda-colonne">
+                                            <div class="d-flex justify-content-between align-items-center agenda-colonne tw:p-2">
                                                 
                                                 <span class="badge">Enfants</span>
                                                 
@@ -358,21 +404,21 @@
                                             
                                         </div>
                                         
-                                        <div class="d-flex  flex-column flex-lg-row justify-content-between gap-2">
+                                        <div class="d-flex  flex-column flex-lg-row tw:justify-between tw:items-center tw:gap-2 tw:border tw:rounded-xl">
                                             
-                                            <div class="agenda-colonne">
+                                            <div class="agenda-colonne tw:p-2">
                                                 
                                                 <span>Sam. 30 Janv. 15h</span>
                                             
                                             </div>
                                             
-                                            <div class="agenda-colonne">
+                                            <div class="agenda-colonne tw:p-2">
                                                 
                                                 <span>Visite guidée "Les Géants du Jurassique"</span>
                                             
                                             </div>
                                             
-                                            <div class="d-flex justify-content-between align-items-center agenda-colonne">
+                                            <div class="d-flex justify-content-between align-items-center agenda-colonne tw:p-2">
                                                 
                                                 <span class="badge">Tout public</span>
                                                 
@@ -384,10 +430,9 @@
                                         
                                     </div>
                                     
-                                    
                                 </div>
                             
-                            </div>
+                            </details>
 
                         </div>
                         
@@ -395,10 +440,12 @@
                     
                     
                     <div class="col-12 col-lg-4">
-                            <div>
-                                <div class=" card d-flex flex-column justify-content-start align-items-center">
+                            
+                        <div>
+                                
+                            <div class=" card d-flex flex-column justify-content-start align-items-center">
                                     
-                                    <div >
+                                <div >
 
                                     <div>
                                         
@@ -406,10 +453,6 @@
 
                                     </div>
                                     
-                                    <div class="d-flex justify-content-start">
-
-                                    </div>
-                                
                                 </div>
                                 
                                 <div>
