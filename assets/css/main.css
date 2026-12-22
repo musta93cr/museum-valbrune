@@ -216,8 +216,14 @@
   .tw\:mr-7 {
     margin-right: calc(var(--tw-spacing) * 7);
   }
+  .tw\:mr-auto {
+    margin-right: auto;
+  }
   .tw\:mb-2 {
     margin-bottom: calc(var(--tw-spacing) * 2);
+  }
+  .tw\:ml-auto {
+    margin-left: auto;
   }
   .tw\:flex {
     display: flex;
@@ -299,6 +305,9 @@
   }
   .tw\:gap-4 {
     gap: calc(var(--tw-spacing) * 4);
+  }
+  .tw\:self-start {
+    align-self: flex-start;
   }
   .tw\:rounded-2xl {
     border-radius: var(--tw-radius-2xl);

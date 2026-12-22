@@ -10,6 +10,8 @@ import './expositions.js';
 
 import './menu.js';
 
+import './agenda.js';
+
 initBandeau();
 
 async function afficherEtatouverture()

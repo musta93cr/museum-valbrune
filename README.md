@@ -384,6 +384,14 @@ utilisation des classes de grille et des outils Flexbox et de Bootstrap pour org
 - adaptation de l'affichage des événements aux différentes tailles d'écran ;
 - conservation de Bootstrap pour les autres composants du site.
 
+#### F12-Agenda dynamique(Agenda.js)
+- récupération des événements depuis un fichier JSON avec `fetch` ;
+- masquage des événements passés ;
+- regroupement des événements par mois et par année ;
+- génération dynamique des accordéons et des cartes événements ;
+- création des filtres par public ;
+- conservation du dernier filtre sélectionné avec `sessionStorage`.
+
 
 ### Questions posées au client et réponses obtenues:
 
@@ -401,7 +409,10 @@ Messages retenus :
  « La longueur maximale du message est celle convenue avec le service informatique. »
 
  Comment afficher les expositions temporaires?
- «par odre croissant selon leur date de fin,on affiche d'abord celui dont la date de fin d'exposition vient avant»
+ «par odre croissant selon leur date de fin,on affiche d'abord celui dont la date de fin d'exposition vient avant».
+ 
+ Comment appliquer une méthose se rappelant du choix du visiteur?
+ « C'est la page qui doit se souvenir du choix du visiteur. La question devrait être technique, pas porter sur les données : il faut utiliser `sessionStorage`. »
  
 
 ### Difficultés rencontrées et solutions trouvées:
@@ -576,6 +587,20 @@ Solutions trouvées :
 - utilisation des éléments natifs `<details>` et `<summary>` pour gérer l'ouverture et la fermeture des mois sans JavaScript ;
 - utilisation des classes Tailwind CSS et de Flexbox pour organiser les événements ;
 - ajustement des espacements et des alignements pour améliorer l'affichage responsive.
+
+#### F12-Agenda dynamique(Agenda.js)
+
+## difficultés
+- manipulation et comparaison des dates ;
+- regroupement des événements par mois et par année ;
+- manipulation des objets contenant des tableaux ;
+- gestion des filtres et mémorisation du choix du visiteur.
+
+## solutions 
+- utilisation de `Date` et `Intl.DateTimeFormat` ;
+- regroupement des événements dans un objet avec `push()` ;
+- utilisation de `filter()` pour filtrer les événements ;
+- utilisation de `sessionStorage` pour mémoriser le dernier filtre sélectionné.
 
 
 ## Sources consultées
